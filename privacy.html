@@ -5,152 +5,204 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy · Slip — 图票</title>
   <meta name="description" content="Privacy Policy for Slip (图票 / 圖票): 100% on-device screenshot organization, zero uploads, no tracking.">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <div class="wrap">
-    <header class="nav">
+  <header class="site-header">
+    <div class="container nav-inner">
       <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
-            <rect x="250" y="150" width="238" height="318" rx="100" fill="#fff"/>
-            <rect x="536" y="150" width="238" height="318" rx="100" fill="#fff"/>
-            <circle cx="396" cy="360" r="70" fill="#0A1238"/>
-            <circle cx="628" cy="360" r="70" fill="#0A1238"/>
-            <rect x="150" y="548" width="724" height="96" rx="48" fill="#0A1238"/>
-            <path fill="#FFC933" d="M294 596H730V722A38 38 0 0 0 730 798V842A64 64 0 0 1 666 906H358A64 64 0 0 1 294 842V798A38 38 0 0 0 294 722Z"/>
-          </svg>
-        </span>
-        <span>Slip · 图票</span>
+        <img class="brand-icon" src="assets/app-icon.png" alt="Slip app icon" width="34" height="34">
+        <span>Slip <span class="brand-sub" data-i18n-en="· 图票" data-i18n-zh-Hans="· 图票" data-i18n-zh-Hant="· 圖票">· 图票</span></span>
       </a>
-      <nav class="links" aria-label="Site navigation">
-        <a href="index.html">Overview</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html" aria-current="page">Privacy</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" data-i18n-en="Overview" data-i18n-zh-Hans="概览" data-i18n-zh-Hant="概覽">Overview</a>
+        <a href="support.html" data-i18n-en="Support" data-i18n-zh-Hans="支持" data-i18n-zh-Hant="支援">Support</a>
+        <a href="privacy.html" aria-current="page" data-i18n-en="Privacy" data-i18n-zh-Hans="隐私" data-i18n-zh-Hant="私隱">Privacy</a>
       </nav>
-    </header>
-
-    <div class="lang-tabs" role="tablist" aria-label="Language">
-      <button role="tab" aria-selected="true" data-lang="en">English</button>
-      <button role="tab" aria-selected="false" data-lang="zh-Hans">简体中文</button>
-      <button role="tab" aria-selected="false" data-lang="zh-Hant">繁體中文</button>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button role="tab" aria-selected="true" data-lang="en">EN</button>
+        <button role="tab" aria-selected="false" data-lang="zh-Hans">简</button>
+        <button role="tab" aria-selected="false" data-lang="zh-Hant">繁</button>
+      </div>
     </div>
+  </header>
 
-    <main class="doc-card">
-      <section class="lang-panel active" data-lang="en">
+  <main class="container-doc">
+    <!-- EN -->
+    <section class="lang-panel active" data-lang="en">
+      <div class="doc-hero">
+        <span class="eyebrow"><span class="eyebrow-dot"></span>Effective Dec 30, 2026</span>
         <h1>Privacy Policy</h1>
-        <p class="meta">Effective date: December 30, 2026 · App: Slip (Screenshot Inbox)</p>
-        <p>Slip is designed so your screenshots never leave your device. We do not operate a cloud server for your content, we do not require an account, and we do not collect, sell, or share personal data.</p>
+        <p>Slip is designed so your screenshots never leave your iPhone. We run no cloud server for your content, require no account, and collect no personal data.</p>
+      </div>
 
-        <h2>1. Data Processing Stays On-Device</h2>
-        <ul>
-          <li>All text recognition (Apple Vision), categorization, entity extraction, and question answering (Apple Intelligence / Foundation Models) run locally on your iPhone or iPad.</li>
-          <li>Extracted titles, summaries, dates, coupons, shopping items, places, and receipts are stored locally in your device's SwiftData database and App Group container (for the Home Screen widget and Share Extension).</li>
-          <li>Slip contains <strong>no third-party analytics, advertising, or tracking SDKs</strong>.</li>
-        </ul>
+      <div class="spec-grid four">
+        <div class="spec-tile"><span class="mono-label">Data Collected</span><strong>None</strong><span>Zero personal data leaves your phone.</span></div>
+        <div class="spec-tile"><span class="mono-label">Tracking</span><strong>None</strong><span>No ads, analytics, or tracking SDKs.</span></div>
+        <div class="spec-tile"><span class="mono-label">Processing</span><strong>On-Device</strong><span>Apple Vision &amp; Apple Intelligence.</span></div>
+        <div class="spec-tile"><span class="mono-label">Optional Maps</span><strong>Opt-In Only</strong><span>Address lookup only after consent.</span></div>
+      </div>
 
-        <h2>2. System Permissions We Request</h2>
-        <ul>
-          <li><strong>Photos</strong>: Used solely to read items tagged as screenshots in your photo library and, only when you explicitly confirm, to delete duplicate or expired screenshots in Cleanup.</li>
-          <li><strong>Calendar (Write-Only)</strong>: Used only to add events you tap to confirm. Slip cannot read your existing calendar events.</li>
-          <li><strong>Reminders</strong>: Used only to add reminders you tap to confirm.</li>
-          <li><strong>Location (When In Use, Optional)</strong>: Used only inside Saved Places to sort your saved addresses by distance.</li>
-          <li><strong>Notifications (Optional)</strong>: Local on-device notifications only, for expiring coupons/events and weekly summaries when you enable them in Settings.</li>
-        </ul>
+      <div class="doc-layout">
+        <aside class="doc-toc" aria-label="Sections">
+          <a href="#en-s1">1. On-Device Processing</a>
+          <a href="#en-s2">2. System Permissions</a>
+          <a href="#en-s3">3. Apple Maps Geocoding</a>
+          <a href="#en-s4">4. Widgets &amp; Deletion</a>
+          <a href="#en-s5">5. Contact</a>
+        </aside>
+        <article class="doc-article">
+          <p><strong>App:</strong> Slip (Screenshot Inbox) · <strong>Bundle ID:</strong> com.fine.shotbox</p>
 
-        <h2>3. The One Optional Network Request (Apple Maps)</h2>
-        <p>Your screenshots and recognized text are never uploaded. The only time data leaves your device is when you open the map or choose to sort Saved Places by distance <strong>and explicitly tap to consent</strong>. In that case, Slip sends the saved place's address string to Apple Maps (MapKit) solely to look up map coordinates. You can use all other features without granting this consent.</p>
+          <h2 id="en-s1">1. Data Processing Stays On-Device</h2>
+          <ul>
+            <li>All text recognition (Apple Vision), categorization, entity extraction, and question answering (Apple Intelligence / Foundation Models) run locally on your iPhone.</li>
+            <li>Extracted titles, summaries, dates, coupons, shopping items, places, and receipts are stored locally in your device's SwiftData database and App Group container (for the Home Screen widget and Share Extension).</li>
+            <li>Slip contains <strong>no third-party analytics, advertising, or tracking SDKs</strong>.</li>
+          </ul>
 
-        <h2>4. Widgets, Spotlight &amp; Data Deletion</h2>
-        <p>Lock Screen widgets show counts only and never display screenshot contents. Spotlight indexes are stored locally by iOS. You can delete individual items inside Slip, or remove all locally stored Slip data at any time by deleting the app from your device.</p>
+          <h2 id="en-s2">2. System Permissions We Request</h2>
+          <ul>
+            <li><strong>Photos</strong>: Used solely to read items tagged as screenshots in your photo library and, only when you explicitly confirm, to delete duplicate or expired screenshots in Cleanup.</li>
+            <li><strong>Calendar (Write-Only)</strong>: Used only to add events you tap to confirm. Slip cannot read your existing calendar events.</li>
+            <li><strong>Reminders</strong>: Used only to add reminders you tap to confirm.</li>
+            <li><strong>Location (When In Use, Optional)</strong>: Used only inside Saved Places to sort your saved addresses by distance.</li>
+            <li><strong>Notifications (Optional)</strong>: Local on-device notifications only, for expiring coupons/events and weekly summaries when you enable them in Settings.</li>
+          </ul>
 
-        <h2>5. Contact</h2>
-        <p>For privacy questions or requests, please open an issue at <a href="https://github.com/okayfine996/shotbox-site/issues">github.com/okayfine996/shotbox-site/issues</a>.</p>
-      </section>
+          <h2 id="en-s3">3. The One Optional Network Request (Apple Maps)</h2>
+          <p>Your screenshots and recognized text are never uploaded. The only time data leaves your device is when you open the map or choose to sort Saved Places by distance <strong>and explicitly tap to consent</strong>. In that case, Slip sends the saved place's address string to Apple Maps (MapKit) solely to look up map coordinates. You can use all other features without granting this consent.</p>
 
-      <section class="lang-panel" data-lang="zh-Hans">
+          <h2 id="en-s4">4. Widgets, Spotlight &amp; Data Deletion</h2>
+          <p>Lock Screen widgets show counts only and never display screenshot contents. Spotlight indexes are stored locally by iOS. You can delete individual items inside Slip, or remove all locally stored Slip data at any time by deleting the app from your device.</p>
+
+          <h2 id="en-s5">5. Contact</h2>
+          <p>For privacy questions or requests, please open an issue at <a href="https://github.com/okayfine996/shotbox-site/issues">github.com/okayfine996/shotbox-site/issues</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- zh-Hans -->
+    <section class="lang-panel" data-lang="zh-Hans">
+      <div class="doc-hero">
+        <span class="eyebrow"><span class="eyebrow-dot"></span>生效日期：2026-12-30</span>
         <h1>隐私政策</h1>
-        <p class="meta">生效日期：2026 年 12 月 30 日 · 应用名称：图票（Slip）</p>
-        <p>图票（Slip）的核心设计原则是让你的截图始终留在自己的设备上。我们不运营存储你内容的云端服务器，不要求注册账号，也不会收集、出售或共享任何个人数据。</p>
+        <p>图票（Slip）的核心原则是让你的截图始终留在自己的 iPhone 上。我们不运营存储你内容的云端服务器，不要求注册账号，不收集任何个人数据。</p>
+      </div>
 
-        <h2>1. 所有识别均在本机完成</h2>
-        <ul>
-          <li>文字识别（Apple Vision）、分类、信息提取与自然语言问答（Apple 智能 / Foundation Models）全部在你的 iPhone 或 iPad 本机离线完成。</li>
-          <li>识别结果（标题、摘要、日期、优惠券、购物清单、地点与小票）仅存储在设备本地的 SwiftData 数据库及 App Group 共享目录（仅用于小组件和分享扩展）。</li>
-          <li>图票<strong>不包含任何第三方统计、广告或追踪 SDK</strong>。</li>
-        </ul>
+      <div class="spec-grid four">
+        <div class="spec-tile"><span class="mono-label">收集数据</span><strong>无</strong><span>零个人数据离开你的设备。</span></div>
+        <div class="spec-tile"><span class="mono-label">追踪与广告</span><strong>无</strong><span>不含任何统计、广告或追踪 SDK。</span></div>
+        <div class="spec-tile"><span class="mono-label">识别方式</span><strong>完全本机</strong><span>Apple Vision 与本机 Apple 智能。</span></div>
+        <div class="spec-tile"><span class="mono-label">地图请求</span><strong>仅限同意后</strong><span>主动同意后才解析已存地址坐标。</span></div>
+      </div>
 
-        <h2>2. 系统权限说明</h2>
-        <ul>
-          <li><strong>相册权限</strong>：仅用于读取相册中的截图；仅在你于“清理”页面主动确认时删除重复或已过期截图。</li>
-          <li><strong>日历（仅写入）</strong>：仅在你点击确认后写入日程，图票无法读取你已有的日历内容。</li>
-          <li><strong>提醒事项</strong>：仅在你点击确认后添加提醒。</li>
-          <li><strong>定位（使用期间，可选）</strong>：仅在“已存地点”页面用于按距离排序。</li>
-          <li><strong>通知（可选）</strong>：全部为本地通知，仅在你于设置页主动开启后提醒即将到期事项或发送每周小结。</li>
-        </ul>
+      <div class="doc-layout">
+        <aside class="doc-toc" aria-label="章节导航">
+          <a href="#zh-s1">1. 本机处理</a>
+          <a href="#zh-s2">2. 系统权限</a>
+          <a href="#zh-s3">3. Apple 地图请求</a>
+          <a href="#zh-s4">4. 小组件与删除</a>
+          <a href="#zh-s5">5. 联系方式</a>
+        </aside>
+        <article class="doc-article">
+          <p><strong>应用名称：</strong>图票（Slip）· <strong>Bundle ID：</strong>com.fine.shotbox</p>
 
-        <h2>3. 唯一的可选网络请求（Apple 地图）</h2>
-        <p>截图与识别文字绝不会上传。唯一会离开设备的数据是：当你打开“已存地点”地图或按距离排序，<strong>并在弹窗中明确同意后</strong>，图票会把已存地点的地址文字发送给 Apple 地图（MapKit）以查询坐标。不同意也可以正常使用其他全部功能。</p>
+          <h2 id="zh-s1">1. 所有识别均在本机完成</h2>
+          <ul>
+            <li>文字识别（Apple Vision）、分类、信息提取与自然语言问答（Apple 智能 / Foundation Models）全部在你的 iPhone 本机离线完成。</li>
+            <li>识别结果（标题、摘要、日期、优惠券、购物清单、地点与小票）仅存储在设备本地的 SwiftData 数据库及 App Group 共享目录（仅用于小组件和分享扩展）。</li>
+            <li>图票<strong>不包含任何第三方统计、广告或追踪 SDK</strong>。</li>
+          </ul>
 
-        <h2>4. 小组件、Spotlight 与数据删除</h2>
-        <p>锁屏小组件仅显示数量，不显示任何截图内容。Spotlight 索引仅由系统保存在本机。你可以随时在 App 内删除单条记录，或直接卸载图票以清除全部本地数据。</p>
+          <h2 id="zh-s2">2. 系统权限说明</h2>
+          <ul>
+            <li><strong>相册权限</strong>：仅用于读取相册中的截图；仅在你于“清理”页面主动确认时删除重复或已过期截图。</li>
+            <li><strong>日历（仅写入）</strong>：仅在你点击确认后写入日程，图票无法读取你已有的日历内容。</li>
+            <li><strong>提醒事项</strong>：仅在你点击确认后添加提醒。</li>
+            <li><strong>定位（使用期间，可选）</strong>：仅在“已存地点”页面用于按距离排序。</li>
+            <li><strong>通知（可选）</strong>：全部为本地通知，仅在你于设置页主动开启后提醒即将到期事项或发送每周小结。</li>
+          </ul>
 
-        <h2>5. 联系方式</h2>
-        <p>如有隐私相关疑问，请前往 <a href="https://github.com/okayfine996/shotbox-site/issues">github.com/okayfine996/shotbox-site/issues</a> 提交反馈。</p>
-      </section>
+          <h2 id="zh-s3">3. 唯一的可选网络请求（Apple 地图）</h2>
+          <p>截图与识别文字绝不会上传。唯一会离开设备的数据是：当你打开“已存地点”地图或按距离排序，<strong>并在弹窗中明确同意后</strong>，图票会把已存地点的地址文字发送给 Apple 地图（MapKit）以查询坐标。不同意也可以正常使用其他全部功能。</p>
 
-      <section class="lang-panel" data-lang="zh-Hant">
+          <h2 id="zh-s4">4. 小组件、Spotlight 与数据删除</h2>
+          <p>锁屏小组件仅显示数量，不显示任何截图内容。Spotlight 索引仅由系统保存在本机。你可以随时在 App 内删除单条记录，或直接卸载图票以清除全部本地数据。</p>
+
+          <h2 id="zh-s5">5. 联系方式</h2>
+          <p>如有隐私相关疑问，请前往 <a href="https://github.com/okayfine996/shotbox-site/issues">github.com/okayfine996/shotbox-site/issues</a> 提交反馈。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- zh-Hant -->
+    <section class="lang-panel" data-lang="zh-Hant">
+      <div class="doc-hero">
+        <span class="eyebrow"><span class="eyebrow-dot"></span>生效日期：2026-12-30</span>
         <h1>私隱政策</h1>
-        <p class="meta">生效日期：2026 年 12 月 30 日 · 應用程式名稱：圖票（Slip）</p>
-        <p>圖票（Slip）的核心設計原則是讓你的截圖始終留在自己的裝置上。我們不營運儲存你內容的雲端伺服器，不要求註冊帳戶，亦不會收集、出售或共享任何個人資料。</p>
+        <p>圖票（Slip）的核心原則是讓你的截圖始終留在自己的 iPhone 上。我們不營運儲存你內容的雲端伺服器，不要求註冊帳戶，亦不收集任何個人資料。</p>
+      </div>
 
-        <h2>1. 所有辨識均在本機完成</h2>
-        <ul>
-          <li>文字辨識（Apple Vision）、分類、資訊擷取及自然語言問答（Apple 智能 / Foundation Models）全部在你的 iPhone 或 iPad 本機離線完成。</li>
-          <li>辨識結果（標題、摘要、日期、優惠券、購物清單、地點與收據）僅儲存於裝置本機的 SwiftData 資料庫及 App Group 共享目錄（僅用於小工具及分享延伸功能）。</li>
-          <li>圖票<strong>不包含任何第三方統計、廣告或追蹤 SDK</strong>。</li>
-        </ul>
+      <div class="spec-grid four">
+        <div class="spec-tile"><span class="mono-label">收集資料</span><strong>無</strong><span>零個人資料離開你的裝置。</span></div>
+        <div class="spec-tile"><span class="mono-label">追蹤與廣告</span><strong>無</strong><span>不含任何統計、廣告或追蹤 SDK。</span></div>
+        <div class="spec-tile"><span class="mono-label">辨識方式</span><strong>完全本機</strong><span>Apple Vision 與本機 Apple 智能。</span></div>
+        <div class="spec-tile"><span class="mono-label">地圖請求</span><strong>僅限同意後</strong><span>主動同意後才解析已存地址座標。</span></div>
+      </div>
 
-        <h2>2. 系統權限說明</h2>
-        <ul>
-          <li><strong>相簿權限</strong>：僅用於讀取相簿中的截圖；僅在你於「清理」頁面主動確認時刪除重複或已過期截圖。</li>
-          <li><strong>日曆（僅寫入）</strong>：僅在你點擊確認後寫入日程，圖票無法讀取你現有的日曆內容。</li>
-          <li><strong>提醒事項</strong>：僅在你點擊確認後新增提醒。</li>
-          <li><strong>定位（使用期間，可選）</strong>：僅在「已存地點」頁面用於按距離排序。</li>
-          <li><strong>通知（可選）</strong>：全部為本機通知，僅在你於設定頁主動開啟後提醒即將到期事項或發送每週小結。</li>
-        </ul>
+      <div class="doc-layout">
+        <aside class="doc-toc" aria-label="章節導覽">
+          <a href="#hk-s1">1. 本機處理</a>
+          <a href="#hk-s2">2. 系統權限</a>
+          <a href="#hk-s3">3. Apple 地圖請求</a>
+          <a href="#hk-s4">4. 小工具與刪除</a>
+          <a href="#hk-s5">5. 聯絡方式</a>
+        </aside>
+        <article class="doc-article">
+          <p><strong>應用程式名稱：</strong>圖票（Slip）· <strong>Bundle ID：</strong>com.fine.shotbox</p>
 
-        <h2>3. 唯一的可選網絡請求（Apple 地圖）</h2>
-        <p>截圖與辨識文字絕不會上載。唯一會離開裝置的資料是：當你打開「已存地點」地圖或按距離排序，<strong>並在彈窗中明確同意後</strong>，圖票會將已存地點的地址文字傳送給 Apple 地圖（MapKit）以查詢座標。不同意亦可正常使用其他全部功能。</p>
+          <h2 id="hk-s1">1. 所有辨識均在本機完成</h2>
+          <ul>
+            <li>文字辨識（Apple Vision）、分類、資訊擷取及自然語言問答（Apple 智能 / Foundation Models）全部在你的 iPhone 本機離線完成。</li>
+            <li>辨識結果（標題、摘要、日期、優惠券、購物清單、地點與收據）僅儲存於裝置本機的 SwiftData 資料庫及 App Group 共享目錄（僅用於小工具及分享延伸功能）。</li>
+            <li>圖票<strong>不包含任何第三方統計、廣告或追蹤 SDK</strong>。</li>
+          </ul>
 
-        <h2>4. 小工具、Spotlight 與資料刪除</h2>
-        <p>鎖定畫面小工具僅顯示數量，不顯示任何截圖內容。Spotlight 索引僅由系統儲存在本機。你可以隨時在 App 內刪除單筆記錄，或直接卸載圖票以清除全部本機資料。</p>
+          <h2 id="hk-s2">2. 系統權限說明</h2>
+          <ul>
+            <li><strong>相簿權限</strong>：僅用於讀取相簿中的截圖；僅在你於「清理」頁面主動確認時刪除重複或已過期截圖。</li>
+            <li><strong>日曆（僅寫入）</strong>：僅在你點擊確認後寫入日程，圖票無法讀取你現有的日曆內容。</li>
+            <li><strong>提醒事項</strong>：僅在你點擊確認後新增提醒。</li>
+            <li><strong>定位（使用期間，可選）</strong>：僅在「已存地點」頁面用於按距離排序。</li>
+            <li><strong>通知（可選）</strong>：全部為本機通知，僅在你於設定頁主動開啟後提醒即將到期事項或發送每週小結。</li>
+          </ul>
 
-        <h2>5. 聯絡方式</h2>
-        <p>如有私隱相關疑問，請前往 <a href="https://github.com/okayfine996/shotbox-site/issues">github.com/okayfine996/shotbox-site/issues</a> 提交意見。</p>
-      </section>
-    </main>
+          <h2 id="hk-s3">3. 唯一的可選網絡請求（Apple 地圖）</h2>
+          <p>截圖與辨識文字絕不會上載。唯一會離開裝置的資料是：當你打開「已存地點」地圖或按距離排序，<strong>並在彈窗中明確同意後</strong>，圖票會將已存地點的地址文字傳送給 Apple 地圖（MapKit）以查詢座標。不同意亦可正常使用其他全部功能。</p>
 
-    <footer>
+          <h2 id="hk-s4">4. 小工具、Spotlight 與資料刪除</h2>
+          <p>鎖定畫面小工具僅顯示數量，不顯示任何截圖內容。Spotlight 索引僅由系統儲存在本機。你可以隨時在 App 內刪除單筆記錄，或直接卸載圖票以清除全部本機資料。</p>
+
+          <h2 id="hk-s5">5. 聯絡方式</h2>
+          <p>如有私隱相關疑問，請前往 <a href="https://github.com/okayfine996/shotbox-site/issues">github.com/okayfine996/shotbox-site/issues</a> 提交意見。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
       <span>© 2026 Slip · 图票</span>
-      <span><a href="index.html">Overview</a> · <a href="support.html">Support</a> · <a href="https://github.com/okayfine996/shotbox-site">GitHub</a></span>
-    </footer>
-  </div>
+      <div class="footer-links">
+        <a href="index.html" data-i18n-en="Overview" data-i18n-zh-Hans="概览" data-i18n-zh-Hant="概覽">Overview</a>
+        <a href="support.html" data-i18n-en="Support" data-i18n-zh-Hans="技术支持" data-i18n-zh-Hant="技術支援">Support</a>
+        <a href="https://github.com/okayfine996/shotbox-site">GitHub</a>
+      </div>
+    </div>
+  </footer>
 
-  <script>
-    (function () {
-      const buttons = document.querySelectorAll('.lang-tabs button');
-      const panels = document.querySelectorAll('.lang-panel');
-      function select(lang) {
-        buttons.forEach(b => b.setAttribute('aria-selected', b.dataset.lang === lang ? 'true' : 'false'));
-        panels.forEach(p => p.classList.toggle('active', p.dataset.lang === lang));
-        document.documentElement.lang = lang;
-      }
-      buttons.forEach(b => b.addEventListener('click', () => select(b.dataset.lang)));
-      const pref = (navigator.language || '').toLowerCase();
-      if (pref.startsWith('zh-hant') || pref.startsWith('zh-hk') || pref.startsWith('zh-tw')) select('zh-Hant');
-      else if (pref.startsWith('zh')) select('zh-Hans');
-    })();
-  </script>
+  <script src="site.js"></script>
 </body>
 </html>
