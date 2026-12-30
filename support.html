@@ -12,18 +12,20 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
-        <img class="brand-icon" src="assets/app-icon.png" alt="Slip app icon" width="34" height="34">
-        <span>Slip <span class="brand-sub" data-i18n-en="· 图票" data-i18n-zh-Hans="· 图票" data-i18n-zh-Hant="· 圖票">· 图票</span></span>
+        <img class="brand-icon" src="assets/app-icon.png" alt="Slip app icon" width="26" height="26">
+        <span data-i18n-en="Slip" data-i18n-zh-Hans="图票" data-i18n-zh-Hant="圖票">Slip</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="index.html" data-i18n-en="Overview" data-i18n-zh-Hans="概览" data-i18n-zh-Hant="概覽">Overview</a>
-        <a href="support.html" aria-current="page" data-i18n-en="Support" data-i18n-zh-Hans="支持" data-i18n-zh-Hant="支援">Support</a>
-        <a href="privacy.html" data-i18n-en="Privacy" data-i18n-zh-Hans="隐私" data-i18n-zh-Hant="私隱">Privacy</a>
-      </nav>
-      <div class="lang-switch" role="tablist" aria-label="Language">
-        <button role="tab" aria-selected="true" data-lang="en">EN</button>
-        <button role="tab" aria-selected="false" data-lang="zh-Hans">简</button>
-        <button role="tab" aria-selected="false" data-lang="zh-Hant">繁</button>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html" data-i18n-en="Overview" data-i18n-zh-Hans="概览" data-i18n-zh-Hant="概覽">Overview</a>
+          <a href="support.html" aria-current="page" data-i18n-en="Support" data-i18n-zh-Hans="支持" data-i18n-zh-Hant="支援">Support</a>
+          <a href="privacy.html" data-i18n-en="Privacy" data-i18n-zh-Hans="隐私" data-i18n-zh-Hant="私隱">Privacy</a>
+        </nav>
+        <div class="lang-switch" role="tablist" aria-label="Language">
+          <button role="tab" aria-selected="true" data-lang="en">EN</button>
+          <button role="tab" aria-selected="false" data-lang="zh-Hans">简</button>
+          <button role="tab" aria-selected="false" data-lang="zh-Hant">繁</button>
+        </div>
       </div>
     </div>
   </header>
@@ -32,220 +34,220 @@
     <!-- EN -->
     <section class="lang-panel active" data-lang="en">
       <div class="doc-hero">
-        <span class="eyebrow"><span class="eyebrow-dot"></span>Help Center</span>
+        <p class="doc-meta">Help</p>
         <h1>Support &amp; FAQ</h1>
-        <p>Everything you need to know about running Slip locally on your iPhone — requirements, permissions, shortcuts, and troubleshooting.</p>
+        <p>System requirements, permission details, shortcuts, and common questions about running Slip on your iPhone.</p>
       </div>
 
-      <div class="spec-grid">
-        <div class="spec-tile">
-          <span class="mono-label">System</span>
+      <div class="meta-bar">
+        <div class="meta-item">
+          <span class="meta-label">System</span>
           <strong>iOS 26 or later</strong>
-          <span>Apple Intelligence–capable iPhone with it turned on.</span>
+          <span class="meta-note">iPhone with Apple Intelligence turned on.</span>
         </div>
-        <div class="spec-tile">
-          <span class="mono-label">Processing</span>
-          <strong>100% On-Device</strong>
-          <span>Never falls back to cloud AI or remote servers.</span>
+        <div class="meta-item">
+          <span class="meta-label">Processing</span>
+          <strong>On-device only</strong>
+          <span class="meta-note">Never falls back to cloud AI or remote servers.</span>
         </div>
-        <div class="spec-tile">
-          <span class="mono-label">Languages</span>
+        <div class="meta-item">
+          <span class="meta-label">Languages</span>
           <strong>EN · 简 · 繁</strong>
-          <span>Natural-language search across English &amp; Chinese.</span>
+          <span class="meta-note">Search works across English and Chinese.</span>
         </div>
       </div>
 
       <div class="faq-list">
         <details class="faq-item" open>
-          <summary>Why does Slip require Apple Intelligence?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>Why does Slip require Apple Intelligence?<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
-            <p>Slip runs all OCR (Apple Vision), extraction, and Q&amp;A (Foundation Models) locally on your iPhone. Enable it under <em>Settings &gt; Apple Intelligence &amp; Siri</em>. Slip never falls back to cloud AI to protect your privacy.</p>
+            <p>Slip runs OCR (Apple Vision), extraction, and Q&amp;A (Foundation Models) locally on your iPhone. Turn it on in <em>Settings &gt; Apple Intelligence &amp; Siri</em>. Slip never falls back to cloud AI to keep your screenshots private.</p>
           </div>
         </details>
         <details class="faq-item">
-          <summary>Why does Slip ask for Full Photo Access?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>Why does Slip ask for Full Photo Access?<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
-            <p>Slip filters your library strictly for screenshots and ignores regular photos. Because iOS does not offer a "screenshots-only" system permission, Full Photo Access is needed to organize existing screenshots automatically. Nothing ever leaves your device.</p>
+            <p>Slip filters your library strictly for screenshots and ignores regular photos. Because iOS does not offer a screenshots-only permission, Full Photo Access is needed to organize existing screenshots automatically. Nothing leaves your device.</p>
           </div>
         </details>
         <details class="faq-item">
-          <summary>Can I add images without a screenshot tag?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>Can I add images without a screenshot tag?<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
             <p>Yes. Use the Share Sheet from any app to send up to 20 images at a time to Slip, or pick photos and files manually from the Library tab.</p>
           </div>
         </details>
         <details class="faq-item">
-          <summary>How do Widgets and Siri Shortcuts work?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>How do Widgets and Siri Shortcuts work?<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
             <ul>
-              <li><strong>Widgets</strong>: Add Slip to your Home Screen for pending counts and expiring coupons. Lock Screen widgets display counts only for privacy.</li>
+              <li><strong>Widgets</strong>: Home Screen widgets show pending counts and expiring coupons. Lock Screen widgets show counts only.</li>
               <li><strong>Siri &amp; Shortcuts</strong>: Use <em>Search Slip</em>, <em>Ask Slip</em>, or chain <em>Recognize Screenshot</em> right after <em>Take Screenshot</em> on Action Button or Back Tap.</li>
             </ul>
           </div>
         </details>
         <details class="faq-item">
-          <summary>What if a recognition result is wrong?<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>What if a recognition result is wrong?<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
-            <p>Open any screenshot detail page and tap <strong>Edit</strong>. Manual edits are preserved and will never be overwritten by automatic re-recognition.</p>
+            <p>Open any screenshot detail page and tap <strong>Edit</strong>. Manual edits are preserved and will not be overwritten by automatic re-recognition.</p>
           </div>
         </details>
       </div>
 
-      <div class="cta-banner">
+      <div class="doc-note-band">
         <div>
           <h2>Still need help?</h2>
-          <p>Found a bug or have a feature idea? Open an issue on GitHub and we'll respond directly.</p>
+          <p>Found a bug or have a suggestion? Open an issue on GitHub.</p>
         </div>
-        <a class="btn primary" href="https://github.com/okayfine996/shotbox-site/issues">Open GitHub Issue →</a>
+        <a class="link-action" href="https://github.com/okayfine996/shotbox-site/issues">Open GitHub Issue →</a>
       </div>
     </section>
 
     <!-- zh-Hans -->
     <section class="lang-panel" data-lang="zh-Hans">
       <div class="doc-hero">
-        <span class="eyebrow"><span class="eyebrow-dot"></span>帮助中心</span>
-        <h1>技术支持与常见问题</h1>
-        <p>关于在本机运行图票（Slip）的系统要求、权限说明、快捷指令与常见疑问，都在这里。</p>
+        <p class="doc-meta">帮助</p>
+        <h1>支持与常见问题</h1>
+        <p>关于在 iPhone 上使用图票（Slip）的系统要求、权限说明、快捷指令与常见问题。</p>
       </div>
 
-      <div class="spec-grid">
-        <div class="spec-tile">
-          <span class="mono-label">系统要求</span>
+      <div class="meta-bar">
+        <div class="meta-item">
+          <span class="meta-label">系统要求</span>
           <strong>iOS 26 及以上</strong>
-          <span>支持并已开启 Apple 智能的 iPhone。</span>
+          <span class="meta-note">支持并已开启 Apple 智能的 iPhone。</span>
         </div>
-        <div class="spec-tile">
-          <span class="mono-label">处理方式</span>
-          <strong>完全本机离线</strong>
-          <span>绝不回退到云端 AI 或外部服务器。</span>
+        <div class="meta-item">
+          <span class="meta-label">处理方式</span>
+          <strong>仅在本机运行</strong>
+          <span class="meta-note">不会回退到云端 AI 或外部服务器。</span>
         </div>
-        <div class="spec-tile">
-          <span class="mono-label">支持语言</span>
+        <div class="meta-item">
+          <span class="meta-label">支持语言</span>
           <strong>简 · 繁 · EN</strong>
-          <span>中英文简繁通用的自然语言检索。</span>
+          <span class="meta-note">支持中英文与简繁通用检索。</span>
         </div>
       </div>
 
       <div class="faq-list">
         <details class="faq-item" open>
-          <summary>为什么需要开启 Apple 智能？<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>为什么需要开启 Apple 智能？<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
-            <p>图票的所有文字识别（Vision）、结构化提取与自然语言问答（Foundation Models）均在 iPhone 本机完成。请在「设置 &gt; Apple 智能与 Siri」中开启。为保护隐私，图票不会改用云端 AI。</p>
+            <p>图票的文字识别（Vision）、结构化提取和自然语言问答（Foundation Models）都在 iPhone 本机完成。请在「设置 &gt; Apple 智能与 Siri」中开启。为了保护隐私，图票不会改用云端 AI。</p>
           </div>
         </details>
         <details class="faq-item">
-          <summary>为什么要请求“完整相册访问”？<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>为什么要请求“完整相册访问”？<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
             <p>iOS 目前没有单独的“仅限截图”授权选项。图票需要完整相册权限来自动筛选带有“截屏”标记的图片，不会读取或处理普通照片，也不会上传任何内容。</p>
           </div>
         </details>
         <details class="faq-item">
-          <summary>没有“截屏”标记的图片能导入吗？<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>没有“截屏”标记的图片能导入吗？<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
-            <p>可以。你可以在其他 App 中通过系统“分享”菜单一次发送最多 20 张图片给图票，也可以在“资料库”中手动从相册或“文件”导入。</p>
+            <p>可以。在其他 App 中通过系统“分享”菜单一次发送最多 20 张图片给图票，也可以在“资料库”中手动从相册或“文件”导入。</p>
           </div>
         </details>
         <details class="faq-item">
-          <summary>小组件和快捷指令怎么用？<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>小组件和快捷指令怎么用？<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
             <ul>
-              <li><strong>小组件</strong>：主屏幕小组件显示待处理数量与即将到期的优惠券；锁屏小组件为保护隐私仅显示数量。</li>
+              <li><strong>小组件</strong>：主屏幕小组件显示待处理数量与即将到期的优惠券；锁屏小组件只显示数量。</li>
               <li><strong>Siri 与快捷指令</strong>：支持“用图票搜索”“问图票”，也可以把“识别截图”动作接在系统“截屏”后面，绑定到操作按钮或轻点背面。</li>
             </ul>
           </div>
         </details>
         <details class="faq-item">
-          <summary>识别结果不准确怎么办？<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>识别结果不准确怎么办？<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
             <p>打开截图详情页点击「编辑」即可手动修改。你改过的结果会被保留，不会被自动重新识别覆盖。</p>
           </div>
         </details>
       </div>
 
-      <div class="cta-banner">
+      <div class="doc-note-band">
         <div>
           <h2>还有其他问题？</h2>
-          <p>遇到异常或有新功能建议，欢迎直接前往 GitHub 提交 Issue。</p>
+          <p>遇到异常或有建议，可以直接在 GitHub 提交 Issue。</p>
         </div>
-        <a class="btn primary" href="https://github.com/okayfine996/shotbox-site/issues">提交 GitHub Issue →</a>
+        <a class="link-action" href="https://github.com/okayfine996/shotbox-site/issues">提交 GitHub Issue →</a>
       </div>
     </section>
 
     <!-- zh-Hant -->
     <section class="lang-panel" data-lang="zh-Hant">
       <div class="doc-hero">
-        <span class="eyebrow"><span class="eyebrow-dot"></span>說明中心</span>
-        <h1>技術支援與常見問題</h1>
-        <p>關於在本機運行圖票（Slip）的系統要求、權限說明、捷徑與常見疑問，都在這裡。</p>
+        <p class="doc-meta">說明</p>
+        <h1>支援與常見問題</h1>
+        <p>關於在 iPhone 上使用圖票（Slip）的系統要求、權限說明、捷徑與常見問題。</p>
       </div>
 
-      <div class="spec-grid">
-        <div class="spec-tile">
-          <span class="mono-label">系統要求</span>
+      <div class="meta-bar">
+        <div class="meta-item">
+          <span class="meta-label">系統要求</span>
           <strong>iOS 26 及以上</strong>
-          <span>支援並已開啟 Apple 智能的 iPhone。</span>
+          <span class="meta-note">支援並已開啟 Apple 智能的 iPhone。</span>
         </div>
-        <div class="spec-tile">
-          <span class="mono-label">處理方式</span>
-          <strong>完全本機離線</strong>
-          <span>絕不改用雲端 AI 或外部伺服器。</span>
+        <div class="meta-item">
+          <span class="meta-label">處理方式</span>
+          <strong>僅於本機運行</strong>
+          <span class="meta-note">不會改用雲端 AI 或外部伺服器。</span>
         </div>
-        <div class="spec-tile">
-          <span class="mono-label">支援語言</span>
+        <div class="meta-item">
+          <span class="meta-label">支援語言</span>
           <strong>繁 · 簡 · EN</strong>
-          <span>中英文簡繁通用的自然語言搜尋。</span>
+          <span class="meta-note">支援中英文與簡繁通用搜尋。</span>
         </div>
       </div>
 
       <div class="faq-list">
         <details class="faq-item" open>
-          <summary>為何需要開啟 Apple 智能？<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>為何需要開啟 Apple 智能？<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
-            <p>圖票的所有文字辨識（Vision）、結構化擷取與自然語言問答（Foundation Models）均在 iPhone 本機完成。請在「設定 &gt; Apple 智能與 Siri」中開啟。為保障私隱，圖票不會改用雲端 AI。</p>
+            <p>圖票的文字辨識（Vision）、結構化擷取與自然語言問答（Foundation Models）都在 iPhone 本機完成。請在「設定 &gt; Apple 智能與 Siri」中開啟。為保障私隱，圖票不會改用雲端 AI。</p>
           </div>
         </details>
         <details class="faq-item">
-          <summary>為何需要請求「完整相片存取權」？<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>為何需要請求「完整相片存取權」？<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
             <p>iOS 目前沒有單獨的「僅限截圖」授權選項。圖票需要完整相簿權限來自動篩選帶有「截圖」標記的圖片，不會讀取普通相片，亦不會上載任何內容。</p>
           </div>
         </details>
         <details class="faq-item">
-          <summary>沒有「截圖」標記的圖片可以匯入嗎？<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>沒有「截圖」標記的圖片可以匯入嗎？<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
-            <p>可以。你可以在其他 App 中透過系統「分享」選單一次傳送最多 20 張圖片至圖票，亦可在「資料庫」中手動從相片或「檔案」匯入。</p>
+            <p>可以。在其他 App 中透過系統「分享」選單一次傳送最多 20 張圖片至圖票，亦可在「資料庫」中手動從相片或「檔案」匯入。</p>
           </div>
         </details>
         <details class="faq-item">
-          <summary>小工具與捷徑如何使用？<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>小工具與捷徑如何使用？<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
             <ul>
-              <li><strong>小工具</strong>：主畫面小工具顯示待處理數量及即將到期的優惠券；鎖定畫面小工具為保障私隱僅顯示數量。</li>
+              <li><strong>小工具</strong>：主畫面小工具顯示待處理數量及即將到期的優惠券；鎖定畫面小工具只顯示數量。</li>
               <li><strong>Siri 與捷徑</strong>：支援「用圖票搜尋」「問圖票」，亦可將「識別截圖」動作接在系統「截圖」後面，綁定至操作按鈕或輕點背面。</li>
             </ul>
           </div>
         </details>
         <details class="faq-item">
-          <summary>辨識結果不準確怎麼辦？<span class="faq-plus" aria-hidden="true">+</span></summary>
+          <summary>辨識結果不準確怎麼辦？<span class="faq-toggle" aria-hidden="true">+</span></summary>
           <div class="faq-body">
             <p>打開截圖詳情頁點擊「編輯」即可手動修改。手動修改的內容會被保留，不會被自動辨識覆蓋。</p>
           </div>
         </details>
       </div>
 
-      <div class="cta-banner">
+      <div class="doc-note-band">
         <div>
           <h2>還有其他問題？</h2>
-          <p>如遇異常或有功能建議，歡迎前往 GitHub 提交 Issue。</p>
+          <p>如遇異常或有建議，歡迎前往 GitHub 提交 Issue。</p>
         </div>
-        <a class="btn primary" href="https://github.com/okayfine996/shotbox-site/issues">提交 GitHub Issue →</a>
+        <a class="link-action" href="https://github.com/okayfine996/shotbox-site/issues">提交 GitHub Issue →</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 Slip · 图票</span>
+      <span>© 2026 <span data-i18n-en="Slip" data-i18n-zh-Hans="图票" data-i18n-zh-Hant="圖票">Slip</span></span>
       <div class="footer-links">
         <a href="index.html" data-i18n-en="Overview" data-i18n-zh-Hans="概览" data-i18n-zh-Hant="概覽">Overview</a>
         <a href="privacy.html" data-i18n-en="Privacy Policy" data-i18n-zh-Hans="隐私政策" data-i18n-zh-Hant="私隱政策">Privacy Policy</a>

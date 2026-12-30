@@ -12,18 +12,20 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
-        <img class="brand-icon" src="assets/app-icon.png" alt="Slip app icon" width="34" height="34">
-        <span>Slip <span class="brand-sub" data-i18n-en="· 图票" data-i18n-zh-Hans="· 图票" data-i18n-zh-Hant="· 圖票">· 图票</span></span>
+        <img class="brand-icon" src="assets/app-icon.png" alt="Slip app icon" width="26" height="26">
+        <span data-i18n-en="Slip" data-i18n-zh-Hans="图票" data-i18n-zh-Hant="圖票">Slip</span>
       </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="index.html" data-i18n-en="Overview" data-i18n-zh-Hans="概览" data-i18n-zh-Hant="概覽">Overview</a>
-        <a href="support.html" data-i18n-en="Support" data-i18n-zh-Hans="支持" data-i18n-zh-Hant="支援">Support</a>
-        <a href="privacy.html" aria-current="page" data-i18n-en="Privacy" data-i18n-zh-Hans="隐私" data-i18n-zh-Hant="私隱">Privacy</a>
-      </nav>
-      <div class="lang-switch" role="tablist" aria-label="Language">
-        <button role="tab" aria-selected="true" data-lang="en">EN</button>
-        <button role="tab" aria-selected="false" data-lang="zh-Hans">简</button>
-        <button role="tab" aria-selected="false" data-lang="zh-Hant">繁</button>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html" data-i18n-en="Overview" data-i18n-zh-Hans="概览" data-i18n-zh-Hant="概覽">Overview</a>
+          <a href="support.html" data-i18n-en="Support" data-i18n-zh-Hans="支持" data-i18n-zh-Hant="支援">Support</a>
+          <a href="privacy.html" aria-current="page" data-i18n-en="Privacy" data-i18n-zh-Hans="隐私" data-i18n-zh-Hant="私隱">Privacy</a>
+        </nav>
+        <div class="lang-switch" role="tablist" aria-label="Language">
+          <button role="tab" aria-selected="true" data-lang="en">EN</button>
+          <button role="tab" aria-selected="false" data-lang="zh-Hans">简</button>
+          <button role="tab" aria-selected="false" data-lang="zh-Hant">繁</button>
+        </div>
       </div>
     </div>
   </header>
@@ -32,16 +34,16 @@
     <!-- EN -->
     <section class="lang-panel active" data-lang="en">
       <div class="doc-hero">
-        <span class="eyebrow"><span class="eyebrow-dot"></span>Effective Dec 30, 2026</span>
+        <p class="doc-meta">Effective December 30, 2026</p>
         <h1>Privacy Policy</h1>
-        <p>Slip is designed so your screenshots never leave your iPhone. We run no cloud server for your content, require no account, and collect no personal data.</p>
+        <p>Slip is designed so your screenshots stay on your iPhone. There is no cloud server storing your content, no account required, and no personal data collected.</p>
       </div>
 
-      <div class="spec-grid four">
-        <div class="spec-tile"><span class="mono-label">Data Collected</span><strong>None</strong><span>Zero personal data leaves your phone.</span></div>
-        <div class="spec-tile"><span class="mono-label">Tracking</span><strong>None</strong><span>No ads, analytics, or tracking SDKs.</span></div>
-        <div class="spec-tile"><span class="mono-label">Processing</span><strong>On-Device</strong><span>Apple Vision &amp; Apple Intelligence.</span></div>
-        <div class="spec-tile"><span class="mono-label">Optional Maps</span><strong>Opt-In Only</strong><span>Address lookup only after consent.</span></div>
+      <div class="meta-bar four">
+        <div class="meta-item"><span class="meta-label">Data Collected</span><strong>None</strong><span class="meta-note">No personal data leaves your device.</span></div>
+        <div class="meta-item"><span class="meta-label">Tracking</span><strong>None</strong><span class="meta-note">No ads, analytics, or tracking SDKs.</span></div>
+        <div class="meta-item"><span class="meta-label">Processing</span><strong>On-device</strong><span class="meta-note">Apple Vision &amp; Apple Intelligence.</span></div>
+        <div class="meta-item"><span class="meta-label">Maps Lookup</span><strong>Opt-in only</strong><span class="meta-note">Address lookup only after consent.</span></div>
       </div>
 
       <div class="doc-layout">
@@ -68,7 +70,7 @@
             <li><strong>Calendar (Write-Only)</strong>: Used only to add events you tap to confirm. Slip cannot read your existing calendar events.</li>
             <li><strong>Reminders</strong>: Used only to add reminders you tap to confirm.</li>
             <li><strong>Location (When In Use, Optional)</strong>: Used only inside Saved Places to sort your saved addresses by distance.</li>
-            <li><strong>Notifications (Optional)</strong>: Local on-device notifications only, for expiring coupons/events and weekly summaries when you enable them in Settings.</li>
+            <li><strong>Notifications (Optional)</strong>: Local on-device notifications only, for expiring coupons or events and weekly summaries when enabled in Settings.</li>
           </ul>
 
           <h2 id="en-s3">3. The One Optional Network Request (Apple Maps)</h2>
@@ -86,16 +88,16 @@
     <!-- zh-Hans -->
     <section class="lang-panel" data-lang="zh-Hans">
       <div class="doc-hero">
-        <span class="eyebrow"><span class="eyebrow-dot"></span>生效日期：2026-12-30</span>
+        <p class="doc-meta">生效日期：2026-12-30</p>
         <h1>隐私政策</h1>
-        <p>图票（Slip）的核心原则是让你的截图始终留在自己的 iPhone 上。我们不运营存储你内容的云端服务器，不要求注册账号，不收集任何个人数据。</p>
+        <p>图票（Slip）的设计原则是让你的截图始终留在自己的 iPhone 上。我们不运营保存你内容的云端服务器，不需要注册账号，也不收集任何个人数据。</p>
       </div>
 
-      <div class="spec-grid four">
-        <div class="spec-tile"><span class="mono-label">收集数据</span><strong>无</strong><span>零个人数据离开你的设备。</span></div>
-        <div class="spec-tile"><span class="mono-label">追踪与广告</span><strong>无</strong><span>不含任何统计、广告或追踪 SDK。</span></div>
-        <div class="spec-tile"><span class="mono-label">识别方式</span><strong>完全本机</strong><span>Apple Vision 与本机 Apple 智能。</span></div>
-        <div class="spec-tile"><span class="mono-label">地图请求</span><strong>仅限同意后</strong><span>主动同意后才解析已存地址坐标。</span></div>
+      <div class="meta-bar four">
+        <div class="meta-item"><span class="meta-label">收集数据</span><strong>无</strong><span class="meta-note">个人数据不会离开设备。</span></div>
+        <div class="meta-item"><span class="meta-label">追踪与广告</span><strong>无</strong><span class="meta-note">不含统计、广告或追踪 SDK。</span></div>
+        <div class="meta-item"><span class="meta-label">识别方式</span><strong>本机离线</strong><span class="meta-note">Apple Vision 与本机 Apple 智能。</span></div>
+        <div class="meta-item"><span class="meta-label">地图请求</span><strong>仅限同意后</strong><span class="meta-note">主动同意后才解析已存地址坐标。</span></div>
       </div>
 
       <div class="doc-layout">
@@ -140,16 +142,16 @@
     <!-- zh-Hant -->
     <section class="lang-panel" data-lang="zh-Hant">
       <div class="doc-hero">
-        <span class="eyebrow"><span class="eyebrow-dot"></span>生效日期：2026-12-30</span>
+        <p class="doc-meta">生效日期：2026-12-30</p>
         <h1>私隱政策</h1>
-        <p>圖票（Slip）的核心原則是讓你的截圖始終留在自己的 iPhone 上。我們不營運儲存你內容的雲端伺服器，不要求註冊帳戶，亦不收集任何個人資料。</p>
+        <p>圖票（Slip）的設計原則是讓你的截圖始終留在自己的 iPhone 上。我們不營運保存你內容的雲端伺服器，不需要註冊帳戶，亦不收集任何個人資料。</p>
       </div>
 
-      <div class="spec-grid four">
-        <div class="spec-tile"><span class="mono-label">收集資料</span><strong>無</strong><span>零個人資料離開你的裝置。</span></div>
-        <div class="spec-tile"><span class="mono-label">追蹤與廣告</span><strong>無</strong><span>不含任何統計、廣告或追蹤 SDK。</span></div>
-        <div class="spec-tile"><span class="mono-label">辨識方式</span><strong>完全本機</strong><span>Apple Vision 與本機 Apple 智能。</span></div>
-        <div class="spec-tile"><span class="mono-label">地圖請求</span><strong>僅限同意後</strong><span>主動同意後才解析已存地址座標。</span></div>
+      <div class="meta-bar four">
+        <div class="meta-item"><span class="meta-label">收集資料</span><strong>無</strong><span class="meta-note">個人資料不會離開裝置。</span></div>
+        <div class="meta-item"><span class="meta-label">追蹤與廣告</span><strong>無</strong><span class="meta-note">不含統計、廣告或追蹤 SDK。</span></div>
+        <div class="meta-item"><span class="meta-label">辨識方式</span><strong>本機離線</strong><span class="meta-note">Apple Vision 與本機 Apple 智能。</span></div>
+        <div class="meta-item"><span class="meta-label">地圖請求</span><strong>僅限同意後</strong><span class="meta-note">主動同意後才解析已存地址座標。</span></div>
       </div>
 
       <div class="doc-layout">
@@ -194,10 +196,10 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>© 2026 Slip · 图票</span>
+      <span>© 2026 <span data-i18n-en="Slip" data-i18n-zh-Hans="图票" data-i18n-zh-Hant="圖票">Slip</span></span>
       <div class="footer-links">
         <a href="index.html" data-i18n-en="Overview" data-i18n-zh-Hans="概览" data-i18n-zh-Hant="概覽">Overview</a>
-        <a href="support.html" data-i18n-en="Support" data-i18n-zh-Hans="技术支持" data-i18n-zh-Hant="技術支援">Support</a>
+        <a href="support.html" data-i18n-en="Support" data-i18n-zh-Hans="支持" data-i18n-zh-Hant="支援">Support</a>
         <a href="https://github.com/okayfine996/shotbox-site">GitHub</a>
       </div>
     </div>
